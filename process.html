@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Process | Urban Mine</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="style.css" rel="stylesheet">
+</head>
+<body data-bs-theme="dark">
+
+  <nav class="navbar sticky-top glass">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="index.html">♻ Urban<span class="gold">Mine</span></a>
+      <div class="nav small">
+        <a class="nav-link" href="index.html">Home</a>
+        <a class="nav-link active-page" href="process.html">Process</a>
+        <a class="nav-link" href="results.html">Results</a>
+        <a class="nav-link" href="about.html">About</a>
+      </div>
+    </div>
+  </nav>
+
+  <header class="hero page-head text-center">
+    <div class="container">
+      <h1 class="display-5 fw-bold">From scrap to <span class="gold">value</span></h1>
+      <p class="lead text-secondary">One input, two recovery paths</p>
+    </div>
+  </header>
+
+  <section class="container">
+    <div class="start mx-auto text-center">📱 Scrap mobile electronics</div>
+
+    <div class="row g-4 mt-2">
+      <div class="col-md-6">
+        <div class="card h-100 path green">
+          <div class="card-body p-4">
+            <h2 class="h5 mb-4">Non-ferromagnetic fraction</h2>
+            <div class="step"><span>1</span><div><b>Electrochemical recovery</b><br>Regenerated ferric ion, a weak oxidizer, selectively recovers base metals.</div></div>
+            <div class="step"><span>2</span><div><b>Precious metal extraction</b><br>Done separately, with better efficiency after base metals are removed.</div></div>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-6">
+        <div class="card h-100 path purple">
+          <div class="card-body p-4">
+            <h2 class="h5 mb-4">Ferromagnetic fraction</h2>
+            <div class="step"><span>1</span><div><b>Anaerobic acid extraction</b><br>Rare earths are extracted from magnets in acid without oxygen.</div></div>
+            <div class="step"><span>2</span><div><b>Rare earth oxides</b><br>Selectively recovered as the final product.</div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="container">
+    <h2 class="fw-bold mb-2">The chemistry behind it</h2>
+    <p class="text-secondary mb-4">General textbook background, added to help explain the method.</p>
+
+    <div class="card p-4 mb-3">
+      <h3 class="h5">1. Ferric ion dissolves base metals</h3>
+      <p class="formula">Cu + 2Fe³⁺ → Cu²⁺ + 2Fe²⁺<br>Ni + 2Fe³⁺ → Ni²⁺ + 2Fe²⁺</p>
+      <p class="mb-0">Fe³⁺ takes electrons from the metal, so the metal goes into solution.</p>
+    </div>
+
+    <div class="card p-4 mb-3">
+      <h3 class="h5">2. Electricity regenerates the oxidizer</h3>
+      <p class="formula">Anode: Fe²⁺ → Fe³⁺ + e⁻<br>Cathode: Cu²⁺ + 2e⁻ → Cu</p>
+      <p class="mb-0">Fe³⁺ is made again and reused, while metal can deposit at the cathode.</p>
+    </div>
+
+    <div class="card p-4 mb-3">
+      <h3 class="h5">3. Why gold stays behind</h3>
+      <p class="mb-0">Gold is much harder to oxidize than copper or nickel. Ferric ion is too weak to dissolve it, so it remains in the solid for a later step.</p>
+    </div>
+
+    <div class="card p-4 mb-3">
+      <h3 class="h5">4. Dissolving magnets without oxygen</h3>
+      <p class="formula">2Nd + 6H⁺ → 2Nd³⁺ + 3H₂<br>Fe + 2H⁺ → Fe²⁺ + H₂</p>
+      <p class="mb-0">Neodymium is a common rare earth in magnets. Keeping oxygen out helps stop iron from turning into Fe³⁺.</p>
+    </div>
+
+    <div class="alert alert-danger mt-4">⚠ These steps use strong acids and can release flammable hydrogen gas. They belong in a proper laboratory only.</div>
+  </section>
+
+  <footer class="text-center text-secondary py-4 border-top">Don't throw it away. Recover it. ♻</footer>
+
+</body>
+</html>
